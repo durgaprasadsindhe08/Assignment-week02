@@ -1,0 +1,301 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+
+/*header section*/
+.header{
+    width: 100%;
+    padding:15px 0px;
+    color:black;
+    display: flex;
+    gap: 200px;
+    justify-content:space-around;
+    align-items: center;
+    border-bottom: 2px solid #ccc;
+}
+.sign-in{
+    display: flex;
+    gap: 15px;
+
+    align-items: center;
+}
+.sign-in button{
+   background-color: rgb(74, 93,249); 
+  padding: 8px;
+  width: 70px;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  font-family: 500;
+  font-size:14px;
+}
+
+.sign-in a {
+    text-decoration:none;
+    font-weight: 500;
+}
+
+
+/*main section*/
+
+
+.G-logo{
+width:150px;
+border: 1px solid #ccc;
+border-radius: 50%;
+object-fit: cover;
+margin: 20px;
+
+
+}
+
+ /* subgroup-1 */
+.sub-group{
+    display: flex;
+    width:400px;
+    justify-content:space-evenly;
+    align-items: center;
+    padding: 0px 4px;
+    gap: 40px;
+  
+
+
+}
+
+
+.sub-logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.sub-logo p{
+font-size: 18px;
+}
+.verified{
+    display: flex;
+    align-items: center;
+}
+.btns{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.f-btn{
+    background-color: rgb(74,93,249);
+    border: none;
+    width: 80px;
+    padding:8px;
+    color: white;
+    font-weight: bold;
+    border-radius:8px ;
+
+}
+.m-btn{
+   background-color:  rgb(231, 234, 238);
+ border: none;
+    width: 80px;
+    padding:8px;
+    color: black;
+    font-weight: bold;
+    font-weight: 18px;
+    border-radius:8px ; 
+}
+/* sub-group2 starts from here */
+.sub-group2{
+    display: flex;
+    width:400px;
+    justify-content:space-evenly;
+    align-items: center;
+    padding: 0px 4px;
+   
+ 
+
+}
+.sub-group2 p{
+    font-weight: bold;
+    
+}
+.sb2{
+    font-weight: normal;
+}
+/* sub-group3 starts from here */
+.sub-group3{
+
+    padding-left: 30px;
+}
+.sub-group3 p{
+    margin:4px 0px;
+}
+
+/* profile section starts from here */
+
+.profile{
+    padding: 10px;
+
+   
+}
+
+/* section1 starts from here  */
+
+.section1{
+ 
+    width: 800px;
+    margin: 10px auto;
+    display: flex;
+    justify-content:center;
+    gap:10px;
+    align-items: center;
+ 
+
+ 
+}
+
+/* section2 starts from here */
+
+.section2{
+width:900px;
+margin:10px auto 0px auto;
+padding:20px;
+
+}
+
+.icons{
+    display: flex;
+    justify-content:space-evenly;
+    gap: 100px;
+
+}
+.svg-icons{
+       opacity: 0.4;
+}
+.svg-icons:hover {
+    opacity:1;
+    cursor: pointer;
+}
+
+.images{
+    margin:0px;
+  width: 100%;
+ display: flex;
+
+
+   
+}
+.image-wrap{
+    width: 300px;
+    height: 300px;
+    position: relative;
+   
+
+  
+   
+}
+.image-wrap img{
+    width:100%;
+    height: 100%;
+ 
+    
+}
+.tint{
+   background-color: black;
+   position: absolute;
+   top: 0;
+   bottom: 0;
+   left: 0;
+   right: 0;
+   opacity: 0.1;
+
+}
+.icon{
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  color: white;
+  transform:translate(-50%,-50%);
+  display: none;
+
+}
+ 
+.image-wrap:hover .tint{
+    cursor:pointer;
+    opacity:0.8;
+    
+}
+.image-wrap:hover .icon{
+    display:flex;
+
+}
+/* section3 starts from here */
+.section3{
+    width:900px;
+    margin: 0  auto;
+    padding:0px 20px;
+      overflow-x:scroll ;
+
+}
+.sec3{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  
+}
+.sec3 h4{
+    color:#191818aa;
+}
+.sec3 a{
+    text-decoration: none;
+    
+}
+.related-acc{
+    width: 150px;
+    height:200px;
+    background-color:white;
+    border: 1px solid white;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 2px;
+    text-align: center;
+    
+}
+.related-acc img{
+    width: 100%;
+    height: 50%;
+    border-radius:8px;
+}
+.sub-sec{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    height: 30px;
+    margin-top: 4px;
+  
+}
+.footer p{
+color: #373636d0;
+margin-top: 0px;
+text-align: center;
+font-size: 14px;
+}
+.btn{
+     background-color:  rgb(231, 234, 238);
+ border: none;
+    padding:8px;
+    color: black;
+    font-weight: bold;
+    border-radius:6px ;
+
+}
+.footer{
+
+    display: flex;
+  justify-content:space-evenly;
+
+
+} 
